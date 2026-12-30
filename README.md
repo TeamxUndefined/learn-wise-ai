@@ -1,41 +1,24 @@
-# Welcome to your LearnWise Project
+# LearnWise AI
 
-## Project info
+LearnWise AI is a finished React/Vite front-end prototype for a learning dashboard, problem solver and tutor experience.
 
-This is your AI-powered learning platform.
+## Run locally
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use your preferred IDE**
-
-To work locally using your own IDE, you can clone this repo and push changes.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+You need Node.js and npm.
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+git clone https://github.com/TeamxUndefined/learn-wise-ai.git
+cd learn-wise-ai
+npm install
 npm run dev
 ```
 
-## What technologies are used for this project?
+Vite prints the local development URL. `npm run build` creates a production bundle and `npm run lint` runs the configured lint check.
 
-This project is built with:
+## Prototype boundaries
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+The source includes dashboard progress and course cards, tutor components, step-by-step problem-solver views and landing-page content. No backend application is included at this revision. Interface controls and sample content do not establish a connected tutor service, persistent student accounts, answer accuracy or working external integrations.
+
+## Licence and security
+
+No `LICENSE` file is present; this README grants no reuse rights. Contact the team before copying or redistributing the code. Report sensitive issues privately using [SECURITY.md](SECURITY.md).
